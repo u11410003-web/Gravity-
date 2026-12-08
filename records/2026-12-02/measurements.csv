@@ -1,2 +1,2 @@
-date,time,station,loop,reading,unit,level_status,instrument_status,notes
-2026-12-02,,,,,,,,
+date,time,station,loop,repeat_no,reading,unit,level_status,instrument_status,notes
+2026-12-02,,,,,,,,,
